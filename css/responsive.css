@@ -1,0 +1,108 @@
+@media (max-width: 991px) {
+
+    /* MENU MOBILE */
+    .menu-btn {
+        display: block;
+    }
+
+    .nav {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: rgba(0,0,0,0.95);
+        flex-direction: column;
+        padding: 30px;
+        display: none;
+        gap: 20px;
+    }
+
+    .nav.active {
+        display: flex;
+    }
+
+    /* HEADER BOTÃO */
+    .btn-primary {
+        display: none;
+    }
+
+    /* HERO */
+    .hero-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 40px;
+    }
+
+    .hero-text h1 {
+        font-size: 3rem;
+    }
+
+    .hero-image img {
+        width: 100%;
+        max-width: 380px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    /* ABOUT */
+    .about-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-image img {
+        width: 100%;
+        max-width: 380px;
+    }
+
+    .stats {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    /* TÍTULOS */
+    .section-title h2 {
+        font-size: 2.2rem;
+    }
+
+    /* GRIDS */
+    .cards-grid,
+    .teams-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* CTA */
+    .cta h2 {
+        font-size: 2rem;
+    }
+
+    .cta p {
+        padding: 0 20px;
+    }
+}
+
+/* TELAS MUITO PEQUENAS */
+@media (max-width: 480px) {
+
+    .hero-text h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero-text p {
+        font-size: 1rem;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+        width: 100%;
+        text-align: center;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+}

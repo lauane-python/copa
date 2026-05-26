@@ -1,0 +1,111 @@
+/* ANIMAÇÃO BASE DE ENTRADA */
+.hero-text,
+.hero-image,
+.about-image,
+.about-text,
+.info-card,
+.team-card,
+.stat-card {
+    opacity: 0;
+    transform: translateY(40px);
+    animation: fadeUp 1s ease forwards;
+}
+
+/* DELAYS PARA EFEITO PREMIUM */
+.hero-text {
+    animation-delay: 0.2s;
+}
+
+.hero-image {
+    animation-delay: 0.4s;
+}
+
+.about-image {
+    animation-delay: 0.2s;
+}
+
+.about-text {
+    animation-delay: 0.4s;
+}
+
+/* CARDS COM STAGGER (efeito escalonado) */
+.info-card:nth-child(1),
+.team-card:nth-child(1),
+.stat-card:nth-child(1) {
+    animation-delay: 0.2s;
+}
+
+.info-card:nth-child(2),
+.team-card:nth-child(2),
+.stat-card:nth-child(2) {
+    animation-delay: 0.4s;
+}
+
+.info-card:nth-child(3),
+.team-card:nth-child(3),
+.stat-card:nth-child(3) {
+    animation-delay: 0.6s;
+}
+
+/* ANIMAÇÃO PRINCIPAL */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(60px);
+        filter: blur(5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+        filter: blur(0);
+    }
+}
+
+/* HOVER FLUTUANTE SUAVE */
+.info-card,
+.team-card,
+.stat-card {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.info-card:hover,
+.team-card:hover,
+.stat-card:hover {
+    transform: translateY(-10px) scale(1.02);
+}
+
+/* HERO IMAGE PULSO LEVE */
+@keyframes float {
+    0% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+    100% {
+        transform: translateY(0px);
+    }
+}
+
+.hero-image img {
+    animation: float 4s ease-in-out infinite;
+}
+
+/* GLOW ANIMADO */
+.glow1,
+.glow2 {
+    animation: pulseGlow 6s ease-in-out infinite;
+}
+
+@keyframes pulseGlow {
+    0%, 100% {
+        opacity: 0.15;
+        transform: scale(1);
+    }
+
+    50% {
+        opacity: 0.25;
+        transform: scale(1.1);
+    }
+}
